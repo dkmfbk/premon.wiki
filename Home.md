@@ -10,4 +10,12 @@ Resources:
 - SemLink 1.2.2c (sl122c)
 
 Mappings:
-- nb10 -> pb17,pbon5
+- nb10 -> pb17,pbon5 (nb10)
+- nb10 -> vn32 (nb10)
+- pb17 -> vn32 (pb17)
+- pbon5 -> vn32 (pbon5)
+- pbon5 -> fn15 (pbon5)
+- vn32 -> wn31,ili,wn30 (vn32)
+- vn32 -> fn15 (semlink)
+- vn32 -> pb17 (semlink)
+- vn32 -> on5 (vn32)
