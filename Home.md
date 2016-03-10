@@ -19,3 +19,4 @@ Mappings:
 - vn32 -> fn15 (semlink)
 - vn32 -> pb17 (semlink)
 - vn32 -> on5 (vn32)
+- fn15 -> fn16 (fn16)
